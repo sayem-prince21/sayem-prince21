@@ -1,4 +1,3 @@
-
 <!-- ================================================= -->
 <!-- SAYEM MOHAMMAD PRINCE | GITHUB PROFILE README      -->
 <!-- ================================================= -->
@@ -6,22 +5,25 @@
 <h1 align="center">Hi 👋, I'm Sayem Mohammad Prince</h1>
 
 <h3 align="center">
-  Software Engineering | AI & Machine Learning | Data Analytics
+  Software Engineering &nbsp;|&nbsp; Data Analytics &nbsp;|&nbsp; Machine Learning
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Enthusiast;Exploring+Artificial+Intelligence;Machine+Learning+Researcher;Passionate+about+Building+Solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+at+DIU;Exploring+Data+Analytics+%26+Machine+Learning;Researching+Phishing+URL+Detection;Building+Practical+Software+Solutions" alt="Typing animation" />
 </p>
 
 <p align="center">
+  <a href="https://sm-prince.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/sayem-mohammad-prince-238852297/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="https://github.com/sayem-prince21">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com/in/sayem-mohammad-prince-238852297/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://freecodecamp.org/certification/sayem-prince470/foundational-c-sharp-with-microsoft">
-    <img src="https://img.shields.io/badge/FreeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" />
+  <a href="https://www.freecodecamp.org/certification/sayem-prince470/foundational-c-sharp-with-microsoft">
+    <img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" alt="freeCodeCamp Certificate" />
   </a>
 </p>
 
@@ -29,107 +31,90 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineering enthusiast with a strong interest in building practical software solutions and exploring emerging technologies.
+I'm a **Software Engineering** undergraduate at **Daffodil International University (DIU)**, Dhaka, in my 10th semester (CGPA 3.37). I enjoy building practical software, analyzing data, and exploring machine learning.
 
-- 🎓 Studying Software Engineering at Daffodil International University.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 📊 Exploring Data Analytics and Data Science.
-- 🔬 Working on research in Phishing URL Detection using Machine Learning.
-- 💻 Enjoy developing web applications and software systems.
-- 🌱 Continuously learning and improving my technical skills.
+- 🎓 B.Sc. in Software Engineering, Daffodil International University
+- 🔬 Researching **machine learning-based phishing URL detection**
+- 📊 Working with data analysis, SQL, and customer segmentation
+- 💻 Building backend APIs and full-stack web applications
+- 🌱 Always learning and improving
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,cs,js,html,css" />
-</p>
-
-**Frameworks & Technologies**
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,django,dotnet,mysql,sqlite,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,html,css" alt="Languages" />
 </p>
 
-**AI, Data Science & Tools**
+**Frameworks, Databases & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=opencv,arduino,raspberrypi" />
+  <img src="https://skillicons.dev/icons?i=react,django,dotnet,mysql,sqlite,git,github,vscode,arduino,raspberrypi" alt="Frameworks and tools" />
 </p>
 
-- Python: Pandas, NumPy, Scikit-learn, Matplotlib
-- Machine Learning: XGBoost, Random Forest, Logistic Regression
-- Explainable AI: SHAP
-- Hardware: ESP32, Arduino, Raspberry Pi
+| Area | Technologies |
+|---|---|
+| **Data & ML** | Pandas, NumPy, Scikit-learn, Matplotlib, XGBoost, Word2Vec, Jupyter Notebook |
+| **Databases** | MySQL, SQLite, Entity Framework Core |
+| **Backend & Web** | ASP.NET Core, Django, REST APIs, JWT, React |
+| **Embedded** | Arduino Uno, ESP32, Raspberry Pi 4 |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Django ToDo Application
-A web-based task management application developed using Django.
-
-[View Repository](https://github.com/sayem-prince21/ToDo_django_project)
-
-### 2. Phishing URL Detection
-Machine Learning research focused on identifying phishing and legitimate URLs using URL-based features, NLP and explainable AI.
-
-### 3. Bus Ticket Booking System
-A backend-driven bus ticket booking application using ASP.NET Core, MySQL, Entity Framework Core and JWT authentication.
-
-### 4. Quick Billing Application
-An offline-first desktop billing solution designed for retail businesses.
-
-### 5. RFM Customer Segmentation
-A data analytics project using MySQL to analyze customer purchasing behavior through RFM segmentation.
+| Project | Description | Stack | Link |
+|---|---|---|---|
+| 🛡️ **Phishing URL Detection** *(ongoing research)* | Machine learning pipeline to detect phishing URLs using URL features and Word2Vec text representations, evaluated with Precision, Recall, F1-score and ROC-AUC | Python, XGBoost, Word2Vec, Scikit-learn | In progress |
+| 📊 **RFM Customer Segmentation** | RFM analysis on superstore sales data to segment customers by purchasing behavior | MySQL, SQL | [Source Code](https://github.com/sayem-prince21/RFM_Segmentation-Superstore_Sales) |
+| 🚌 **Bus Ticket Booking System** | Backend API for route search, seat availability, booking and cancellation, with JWT authentication, role-based access and duplicate-seat prevention | ASP.NET Core, C#, EF Core, MySQL | [Source Code](https://github.com/sayem-prince21/BusTicketBooking) |
+| 🧾 **Quick Billing Application** *(ongoing)* | Offline, single-device billing app for retail shops with product management, cart-based billing and payment tracking | React, ASP.NET Core, SQLite | [Source Code](https://github.com/sayem-prince21/QuickBill) |
+| ✅ **Django ToDo App** | Web-based task management application | Django | [Source Code](https://github.com/sayem-prince21/ToDo_django_project) |
 
 ---
 
-## 📊 GitHub Statistics
+## 🌍 Most Used Languages
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sayem-prince21&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=sayem-prince21&theme=tokyonight&hide_border=true" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayem-prince21&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used languages" />
 </p>
 
-<p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sayem-prince21&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+---
+
+## 🤝 Leadership & Activities
+
+- **Public Relations Secretary**, DIU Software Engineering Club (DIUSEC), Oct 2025 – Sep 2026
+- **Editor**, [SWEOrbit Tech Magazine](https://diusec.swe.bd/magazine), DIU Software Engineering Club
+- **Organizer**, National Data Science Summit 2026 and SQAT Summit 2026
+- **Volunteer**, Cyber Security Awareness Day 2025
 
 ---
 
 ## 🎯 Current Focus
 
-- Improving Machine Learning and NLP knowledge.
-- Researching explainable phishing detection systems.
-- Developing full-stack applications.
-- Exploring AI-powered software solutions.
+- Researching explainable phishing detection with machine learning
+- Building a full-stack offline billing application
+- Strengthening data analysis and ML fundamentals
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
 <p align="center">
-  <a href="https://linkedin.com/in/sayem-mohammad-prince-238852297/">
-    LinkedIn
-  </a>
-  •
-  <a href="https://github.com/sayem-prince21">
-    GitHub
-  </a>
-  •
-  <a href="https://freecodecamp.org/certification/sayem-prince470/foundational-c-sharp-with-microsoft">
-    FreeCodeCamp
-  </a>
+  <a href="https://sm-prince.vercel.app/">Portfolio</a>
+  &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/sayem-mohammad-prince-238852297/">LinkedIn</a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/sayem-prince21">GitHub</a>
 </p>
 
 <p align="center">
-  <i>Building, Learning, and Exploring Technology.</i>
+  <i>Building, learning, and exploring technology.</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:9333EA&height=100&section=footer" alt="Footer" />
 </p>
